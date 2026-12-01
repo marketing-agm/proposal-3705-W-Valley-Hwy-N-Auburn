@@ -7,8 +7,7 @@ FONPEE, LLC, or to raise with Ownership.
 
 ## From AGM
 
-1. **Fees.** Confirm the Seneca fee structure applies here (see `CONTENT-TODO.md`).
-2. **Management agreement.** A draft agreement to replace the "Request the Agreement" email button.
+1. **Management agreement.** A draft agreement to replace the "Request the Agreement" email button.
 
 ## Points noticed in the draft lease (tenant draft v1), for Ownership's counsel
 

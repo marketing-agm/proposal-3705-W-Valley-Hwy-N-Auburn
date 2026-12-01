@@ -2,10 +2,9 @@
 
 ## Outstanding
 
-1. **Confirm the fees.** The fee structure is carried over from the 838 Seneca proposal: $750 a month
-   until lease commencement, then 3% of gross rents with a $1,500 monthly minimum, plus $1,500 one-time
-   onboarding. At $70,000 a month, 3% is $2,100. The figures appear on the cover letter, the contents
-   line, the Fees page and the Fees rail.
+1. **Fees (set 2026-12-01).** 3% of gross rents with a $1,000 monthly minimum, from management
+   commencement. No $750 interim fee and no onboarding fee. The figures appear on the cover letter, the
+   contents line, the Fees page and the Fees rail.
 2. **Management agreement.** There is no Auburn agreement PDF. The "Request the Agreement" button on
    slide 09 opens an email to Cindy Miller. Swap in a PDF download once a draft exists (see README).
 3. **Check the lease figures against the lease as signed.** Everything on the Property, 90 Days,

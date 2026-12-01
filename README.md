@@ -91,6 +91,5 @@ All events are tagged with `proposal: commercial-microsite`.
   Reporting, `#insurance` to Fees and `#contact` to Agreement, via the `ALIAS` map in the routing script.
 - **Printing.** A print stylesheet renders every section in order with the nav, rail, pager and the
   amber placeholder highlights suppressed, so the owner can save or forward a clean PDF.
-- Fee figures carry over from the Seneca proposal: $750/month until lease commencement, then 3% of
-  gross rents with a $1,500 monthly minimum, and $1,500 one-time onboarding. At $70,000 a month, 3% is
-  $2,100. Confirm them before this goes to Ownership.
+- Fees: 3% of gross rents with a $1,000 monthly minimum from management commencement. No interim fee
+  and no onboarding fee. At $70,000 a month, 3% is $2,100. Capital project coordination is priced by project.
