@@ -42,5 +42,5 @@ legal advice.
 | Tenant | Papé Material Handling, Inc., an Oregon corporation. Notices: 355 Goodpasture Island Road, Suite 300, Eugene, OR 97401 |
 | Parcel | 022104-9098, King County. 2026 assessed value $9,660,400 |
 | Lease | Commences 2027-01-01, rent from 2027-03-01, expires 2034-02-28. $70,000/month NNN, +3.5% each March 1. Deposit $86,047.87. Two 5-year renewals on 9 months' notice. ROFO |
-| Team | Cindy Miller, Herman Chan, Alix Vanwagoner, Makenzie Burks, as on the Seneca proposal, plus Justin Totten, Director of Construction & Facilities (main line only; add his direct line and email when known) |
+| Team | Cindy Miller, Herman Chan, Alix Vanwagoner, Makenzie Burks, as on the Seneca proposal, plus Justin Totten, Director of Construction & Facilities (jtotten@agm.construction, main line 206.622.8600) |
 | Cover letter | Addressed to Mr. Mike Cotter, signed by Courtney Severson |
