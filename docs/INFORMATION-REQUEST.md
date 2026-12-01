@@ -5,9 +5,27 @@ FONPEE, LLC, or to raise with Ownership.
 
 ---
 
-## From AGM
+## Points to reconcile between the draft agreement (2026.12.01) and the proposal
 
-1. **Management agreement.** A draft agreement to replace the "Request the Agreement" email button.
+The owner can read both, so one side should change before this goes out.
+
+1. **Onboarding fee.** Section 12(b) charges a one-time onboarding fee of at least $1,000. The proposal
+   has no onboarding fee.
+2. **Vacancy Fee.** Section 12(a) converts a "Vacancy Fee" to the Base Fee on lease commencement, but
+   the agreement never sets a Vacancy Fee. The proposal has one fee, 3% with a $1,000 minimum, from the
+   start of management, which matches the Base Fee.
+3. **Portal and platform cost.** Slide 08 lists Owner Portal access as included at no additional charge.
+   Section 3(g) charges $125 a month for website hosting and a separate monthly software and platform fee.
+4. **Inspections.** Section 3(k) says the property is inspected no less than monthly at Owner's expense.
+   Slide 04 says quarterly once leased and monthly until commencement.
+5. **After-hours emergency calls.** Exhibit 2 bills $200 an hour (minimum $200). The proposal presents
+   the 24/7 line without a charge.
+6. **Fees and terms the proposal does not mention.** A $500 offboarding fee (12(b)), an Early Termination
+   Fee (10(g)), one-year renewal terms on 90 days' notice (2), a 12% annual late fee on unpaid fees
+   (12(a)), and a $5,000 routine repair approval threshold (3(l)) where the proposal says the limit is
+   set with Ownership.
+7. **Blanks.** Effective date, Initial Term end date, the property's common name, and Owner's notice
+   contact.
 
 ## Points noticed in the draft lease (tenant draft v1), for Ownership's counsel
 

@@ -83,9 +83,10 @@ All events are tagged with `proposal: commercial-microsite`.
 - Placeholder styles are kept: a value still to be supplied renders as an amber `[bracketed]` chip
   (`<span class="tbd">`) and an unfinished page can carry a dashed amber `.tbd-note`. The proposal ships
   with none. See `CONTENT-TODO.md` for the release check.
-- **Agreement button.** No Auburn management agreement PDF exists yet, so the Ready to Proceed button
-  ("Request the Agreement") opens an email to Cindy Miller. To publish an agreement instead, add the PDF
-  to the repo root and point the button's `href` at it with a `download` name, as the Seneca site does.
+- **Agreement button.** "Management Agreement" on slide 09 downloads
+  `AGM-3705-W-Valley-Hwy-N-Management-Agreement.pdf`, the draft dated 2026.12.01, saved as
+  `FONPEE LLC - Management Agreement - DRAFT - 2026.12.01.pdf`. To publish a newer draft, replace that
+  file and update the `download` name on the button in `index.html`.
 - The final management agreement form is to be reviewed by counsel before it is sent for signature.
 - **Old links keep working.** `#letter` and `#contents` resolve to the Cover, `#technology` to
   Reporting, `#insurance` to Fees and `#contact` to Agreement, via the `ALIAS` map in the routing script.

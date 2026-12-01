@@ -5,8 +5,8 @@
 1. **Fees (set 2026-12-01).** 3% of gross rents with a $1,000 monthly minimum, from management
    commencement. No $750 interim fee and no onboarding fee. The figures appear on the cover letter, the
    contents line, the Fees page and the Fees rail.
-2. **Management agreement.** There is no Auburn agreement PDF. The "Request the Agreement" button on
-   slide 09 opens an email to Cindy Miller. Swap in a PDF download once a draft exists (see README).
+2. **Management agreement.** The button on slide 09 downloads the draft dated 2026.12.01. It disagrees
+   with the proposal in places; see `docs/INFORMATION-REQUEST.md`.
 3. **Check the lease figures against the lease as signed.** Everything on the Property, 90 Days,
    Operations, Strategy and Fees pages comes from the tenant's draft lease (v1) and the October 2026
    LOI. See `docs/INFORMATION-REQUEST.md` for the points that should be settled first.
@@ -43,4 +43,4 @@ Same sections, layout and voice. Tailored content:
 - Strategy: Hold or Sell (with Papé's ROFO), Renewal and Rent Growth, and Brokers (JLL, Lee & Associates).
 - Track Record: the same Pacific Business Park case study and comparable assets, noting Pacific is a
   short drive south.
-- Agreement: the agreement button requests the agreement by email.
+- Agreement: the button downloads the FONPEE, LLC draft management agreement of 2026.12.01.
